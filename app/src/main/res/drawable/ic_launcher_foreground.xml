@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- White rounded card -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M36,26h36a10,10 0,0 1,10 10v36a10,10 0,0 1,-10 10h-36a10,10 0,0 1,-10 -10v-36a10,10 0,0 1,10 -10z" />
+    <!-- Letter F (blue) -->
+    <path android:fillColor="#0055A4"
+        android:pathData="M33,36h14v5.5h-8.5v5h6.5v4.5h-6.5v11h-5.5z" />
+    <!-- Letter A (red) -->
+    <path android:fillColor="#EF4135" android:fillType="evenOdd"
+        android:pathData="M60,36h8l9,26h-6l-1.7,-5.5h-10.6l-1.7,5.5h-6zM60.2,51.5h7.6l-3.8,-11z" />
+    <!-- Flag bar: blue | (white) | red -->
+    <path android:fillColor="#0055A4" android:pathData="M33,67h15v4h-15z" />
+    <path android:fillColor="#EF4135" android:pathData="M62,67h15v4h-15z" />
+</vector>

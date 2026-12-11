@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">French Academy</string>
+    <string name="lessons">Lessons</string>
+    <string name="lessons_desc">Learn words by category</string>
+    <string name="quiz">Quiz</string>
+    <string name="quiz_desc">Test what you have learned</string>
+    <string name="favorites">Favorites</string>
+    <string name="favorites_desc">Review your saved words</string>
+    <string name="progress">My Progress</string>
+    <string name="progress_desc">Lessons completed and scores</string>
+    <string name="profile">Profile</string>
+    <string name="profile_desc">Your info and reminders</string>
+    <string name="choose_quiz">Choose a Quiz</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="next">Next</string>
+    <string name="finish">See Results</string>
+    <string name="retry">Try Again</string>
+    <string name="review_lesson">Review Lesson</string>
+    <string name="home">Back to Home</string>
+    <string name="results">Quiz Results</string>
+    <string name="save">Save Changes</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="daily_reminder">Daily practice reminder (6 PM)</string>
+    <string name="send_reminder_now">Send a reminder now</string>
+    <string name="no_favorites">No favorite words yet.\nTap the ♡ next to a word in any lesson to save it here.</string>
+    <string name="no_results">No quizzes taken yet.</string>
+    <string name="listen">Listen</string>
+    <string name="favorite">Favorite</string>
+    <string name="reminder_channel">Practice reminders</string>
+</resources>
